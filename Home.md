@@ -1,0 +1,15 @@
+# InternetTest Wiki
+InternetTest permet de tester votre connexion Internet.
+## Fonctionnalités
+* Mode sombre
+* Permet de tester sa connexion Internet
+* Navigateur intégré
+* Système de mise à jour
+## Branches
+Il existe 2 branches : 
+* master
+* Version_Next
+
+La branche Version_Next est une branche pour les prochaines versions.
+
+La branche master est la branche pour les versions stables.
