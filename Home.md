@@ -14,3 +14,8 @@ Il existe 2 branches :
 La branche Version_Next est une branche pour les prochaines versions.
 
 La branche master est la branche pour les versions stables.
+## Paramètres
+Il existe plusieurs paramètres :
+* Afficher ou non des notifications lors du test de la connexion. (défaut : on)
+* Afficher ou non un message d'avertissement lors de l'ouverture du navigateur intégré. (défaut : on)
+* Utiliser ou non le thème sombre (défaut : off)
