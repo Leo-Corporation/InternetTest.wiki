@@ -9,9 +9,9 @@ InternetTest permet de tester votre connexion Internet.
 ## Branches
 Il existe 2 branches : 
 * master
-* Version_Next
+* Version_Next-[nom de la version]
 
-La branche Version_Next est une branche pour les prochaines versions.
+La branche Version_Next est une branche pour les prochaines versions (tests).
 
 La branche master est la branche pour les versions stables.
 ## Paramètres
