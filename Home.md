@@ -6,6 +6,8 @@ InternetTest permet de tester votre connexion Internet.
 * Navigateur intégré
 * Système de mise à jour
 * Paramètres
+* Langues
+* Installation des mises à jour automatiquement 
 ## Branches
 Il existe 2 branches : 
 * master
