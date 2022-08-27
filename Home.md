@@ -18,8 +18,8 @@ A: We, Léo Corporation, do not collect any data from you.
 
 A: InternetTest is available on three platforms:
 
-- Léo Corporation's [website](https://en.leocorp.fr/store) and [blog](https://leopeyronnetcorp.blogspot.com/)
+- Léo Corporation's [website](https://leocorporation.dev/store) and [blog](https://blog.leocorporation.dev/)
 - Xalyus Store
-- Mediafire direct [link](https://www.mediafire.com/file/0kjbuyapbwelabb/InternetTest_4_Setup.msi/file)
+- Mediafire direct [link](https://tinyurl.com/DownloadITP7)
 
 > Note: Since InternetTest is open-source, people might create a variant of InternetTest with a malicious software in it. The three above platforms are the only platforms where you can download and use safely InternetTest.
