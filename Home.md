@@ -1,25 +1,35 @@
-# InternetTest Wiki
-## Introduction
-InternetTest is a Windows only software that allows you to check if an access to Internet is available. The original name of InternetTest was "Testeur de connexion Internet", wich means "Internet connection tester".
-## QnA
-**Q: How does InternetTest knows if I'm connected to Internet?**
+# InternetTest Pro
 
-A: InternetTest tries to go to a website (that you can specify), and if it isn't able to have response, this means that you have probably no internet connection. If InternetTest can get a response from the website, it means that you have an Internet access.
+Welcome to the InternetTest wiki!
 
-**Q: How does InternetTest localize my IP address?**
+## Overview
 
-A: InternetTest uses the [IP-API's api](https://ip-api.com) to get informations of your position.
+**InternetTest Pro** is a comprehensive connection utility designed for Windows users. It offers a suite of tools to monitor, diagnose, and optimize internet connectivity, providing actionable insights and enhancing the online experience.
 
-**Q: Which data is sent to you?**
+## Key Features
 
-A: We, Léo Corporation, do not collect any data from you.
+- **Connection Checks**: Verify internet connectivity and assess online status.
+- **Speed Testing**: Measure connection speed to ensure optimal performance.
+- **Website Availability**: Check real-time status of websites.
+- **DNS Lookup**: Retrieve DNS information for domains.
+- **WiFi Insights**: Discover nearby networks and their details.
+- **IP Address Info**: View current IP address and geolocation data.
+- **Network Diagnostics**: Utilize ping and traceroute to evaluate network performance.
+- **WiFi Password Recovery**: Retrieve stored WiFi passwords for known networks.
 
-**Q: Where is InternetTest available on?**
+## User Experience
 
-A: InternetTest is available on three platforms:
+- **Customized Dashboard**: Tailored interface with frequently used tools.
+- **Dark Mode**: Stylish and eye-friendly interface option.
+- **Automatic Updates**: Seamless software updates for the latest features.
+- **Settings Customization**: Personalize notifications, startup behavior, and testing protocols.
+- **Confidential Mode**: Enhanced privacy by concealing sensitive data.
+- **Multilingual Support**: Available in English, French, Simplified Chinese, and Italian.
 
-- Léo Corporation's [website](https://leocorporation.dev/store) and [blog](https://blog.leocorporation.dev/)
-- Xalyus Store
-- Mediafire direct [link](https://tinyurl.com/DownloadITP7)
+## Compatibility
 
-> Note: Since InternetTest is open-source, people might create a variant of InternetTest with a malicious software in it. The three above platforms are the only platforms where you can download and use safely InternetTest.
+Compatible with Windows 7 to 11. Legacy platforms may require manual installation of the .NET Desktop SDK.
+
+---
+
+InternetTest Pro brings together essential tools for Windows users to manage their internet connections effectively, ensuring a smooth and optimized online experience.
