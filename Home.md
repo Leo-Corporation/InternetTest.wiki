@@ -8,27 +8,28 @@ Welcome to the InternetTest wiki!
 
 ## Key Features
 
-- **Connection Checks**: Verify internet connectivity and assess online status.
-- **Speed Testing**: Measure connection speed to ensure optimal performance.
-- **Website Availability**: Check real-time status of websites.
-- **DNS Lookup**: Retrieve DNS information for domains.
-- **WiFi Insights**: Discover nearby networks and their details.
-- **IP Address Info**: View current IP address and geolocation data.
-- **Network Diagnostics**: Utilize ping and traceroute to evaluate network performance.
-- **WiFi Password Recovery**: Retrieve stored WiFi passwords for known networks.
+-   **Connection Checks**: Verify internet connectivity and assess online status.
+-   **Speed Testing**: Measure connection speed to ensure optimal performance.
+-   **Website Availability**: Check real-time status of websites.
+-   **DNS Lookup**: Retrieve DNS information for domains.
+-   **WiFi Insights**: Discover nearby networks and their details.
+-   **IP Address Info**: View current IP address and geolocation data.
+-   **Network Diagnostics**: Utilize ping and traceroute to evaluate network performance.
+-   **WiFi Password Recovery**: Retrieve stored WiFi passwords for known networks.
 
 ## User Experience
 
-- **Customized Dashboard**: Tailored interface with frequently used tools.
-- **Dark Mode**: Stylish and eye-friendly interface option.
-- **Automatic Updates**: Seamless software updates for the latest features.
-- **Settings Customization**: Personalize notifications, startup behavior, and testing protocols.
-- **Confidential Mode**: Enhanced privacy by concealing sensitive data.
-- **Multilingual Support**: Available in English, French, Simplified Chinese, and Italian.
+-   **Modern Home Dashboard**: Tailored interface with frequently used tools.
+-   **Dark Mode**: Stylish and eye-friendly interface option.
+-   **Automatic Updates**: Seamless software updates for the latest features.
+-   **Settings Customization**: Personalize notifications, startup behavior, and testing protocols.
+-   **Confidential Mode**: Enhanced privacy by concealing sensitive data.
+-   **Multilingual Support**: Available in English, French, Simplified Chinese, and Italian.
 
 ## Compatibility
 
-Compatible with Windows 7 to 11. Legacy platforms may require manual installation of the .NET Desktop SDK.
+Compatible with Windows 10/11. Legacy platforms may require manual installation of the .NET Desktop SDK.
+With v9.0, support for Windows 7/8 has been dropped.
 
 ---
 

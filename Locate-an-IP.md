@@ -2,6 +2,8 @@ The IP Locator tool, integrated within InternetTest Pro, offers users a comprehe
 
 ## Overview
 
+![The Locate IP page](https://github.com/user-attachments/assets/90f481f9-0fc7-434c-8607-6ab622b853de)
+
 InternetTest Pro's IP Locator tool serves as a versatile resource for users seeking to explore and understand the intricacies of IP addresses and their associated information. Whether users require details about their own public IP or seek to investigate external IPs and URLs, this tool offers a user-friendly interface and robust functionality to meet their needs.
 
 ## Features
