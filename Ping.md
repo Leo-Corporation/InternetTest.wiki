@@ -2,10 +2,12 @@ The Ping page allows you to execute a ping command to a specified URL or IP addr
 
 ## Features
 
-### 1. Ping request
+### Ping request
 
-You can enter an IP address or a URL to execute a ping command in the dedicated text field.
-![The Ping page](https://github.com/user-attachments/assets/7fa24e7c-67ed-424d-9963-515985e88a64)
+You can enter an IP address or a URL to execute a ping command in the dedicated text field. A text field allows you to provide the amount of packages to send to the specified target.
+
+<img width="950" height="600" alt="The ping page" src="https://github.com/user-attachments/assets/ef6e3113-d953-4f56-a7d0-ef1dafee5d82" />
+
 At the bottom, you can find various detailed information:
 | Metric             | Description                                      |
 |--------------------|--------------------------------------------------|
@@ -16,9 +18,3 @@ At the bottom, you can find various detailed information:
 | Package(s) Sent    | The number of packets sent during the ping test. |
 | Package(s) Received| The number of packets successfully received.     |
 | Package(s) Lost    | The number of packets lost during the test.      |
-
-### 2. Options
-![The options menu](https://github.com/user-attachments/assets/19d266a9-bd4f-4014-bc81-4e88ee804933)
-
-You can access the option menu by clicking the Settings icon next to the text field.
-In this menu, you can change the number of requests to make at each request. For example a request number of `4` will make 4 ping requests to the specified address.
