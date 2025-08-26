@@ -8,31 +8,32 @@ InternetTest Pro's WiFi Password Recovery tool addresses common challenges encou
 
 ### 1. Retrieve Saved WiFi Networks and Passwords
 
-![Users can refresh the list using the "Get locally stored networks" button](https://github.com/Leo-Corporation/InternetTest/assets/55453279/02c5dc33-b8d5-41a0-8911-95546d7c98b5)
+
+<img width="950" height="600" alt="Users can refresh the list using the Refresh button" src="https://github.com/user-attachments/assets/004885c1-3098-432f-a244-8ea474b592ab" />
+
 
 InternetTest Pro's WiFi Password Recovery tool enables users to effortlessly obtain a comprehensive list of all saved WiFi networks along with their corresponding passwords. This functionality proves invaluable in scenarios where users need to access previously connected networks but have misplaced or forgotten the credentials.
 
-### 2. Clipboard Copy Functionality
+### 2. Export options
 
-![Users can copy a WiFI information using the clipboard icon](https://github.com/Leo-Corporation/InternetTest/assets/55453279/e735d409-3c23-433a-b522-838b9d4fa73c)
+<img width="950" height="600" alt="You can copy WiFi information as text or export it as a QR Code. You can also export all WiFi profiles to a specific folder" src="https://github.com/user-attachments/assets/d28823bd-9d63-42ab-b275-d4787e6f5c2c" />
+
 
 With the clipboard copy feature, users can easily copy all WiFi information, including network names and passwords, to the clipboard with a simple click.
 
-### 3. Export to Folder with netsh wlan Export Data
-
-![The export menu allows users to export with or without passwords their WiFi data to a folder](https://github.com/Leo-Corporation/InternetTest/assets/55453279/b2895569-0211-4338-ad8f-11b852478f14)
-
-InternetTest Pro offers the ability to export WiFi network data to a designated folder using the `netsh wlan` export command. This feature allows users to archive and organize network information for future reference or sharing purposes. You can easily backup your WiFI information using this feature.
+InternetTest Pro also offers the ability to export WiFi network data to a designated folder using the `netsh wlan` export command. This feature allows users to archive and organize network information for future reference or sharing purposes. You can easily backup your WiFI information using this feature.
 
 ### 4. Search Functionality
 
-![The search box allows users to quickly find a network](https://github.com/Leo-Corporation/InternetTest/assets/55453279/b06ca028-0ffa-4307-893f-24ba7d8b20e2)
+<img width="950" height="600" alt="The search box allows users to quickly find a network" src="https://github.com/user-attachments/assets/76fc72af-8386-493e-a065-008ec7557f16" />
+
 
 The WiFi Password Recovery tool incorporates a robust search feature, empowering users to quickly locate specific saved networks from the comprehensive list.
 
 ### 5. Detailed view
 
-![The detailed view includes several relevant information](https://github.com/Leo-Corporation/InternetTest/assets/55453279/241e0171-1edc-472a-a735-bdb280f04823)
+<img width="950" height="600" alt="The detailed view includes several relevant information" src="https://github.com/user-attachments/assets/87132a74-7ede-41f9-9611-1c5e6ab7c58d" />
+
 
 The detailed view provide users with all important information that they may find relevant about the network. It can be toggled using the chevron next to the network's name.
 
